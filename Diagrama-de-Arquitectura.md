@@ -1,0 +1,1 @@
+![Diagrama de arquitectura](https://user-images.githubusercontent.com/31358718/118338027-8533a280-b4eb-11eb-93c9-1131d9a11af6.png)
