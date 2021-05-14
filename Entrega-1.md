@@ -1,4 +1,5 @@
-![Untitled Workspace](https://user-images.githubusercontent.com/31372437/118333650-74326380-b4e2-11eb-8e2a-ae77a28679f0.jpg)
+![Untitled Workspace (1)](https://user-images.githubusercontent.com/31372437/118336278-ba3df600-b4e7-11eb-83b7-f6502b801512.jpg)
+
 
 # 1. Un usuario lista reseñas creadas en su página de incio **(sin modificar)**
 El usuario al ingresar a la app verá los post cargados hasta el momento en orden descendiente con respecto a su fecha de creación
