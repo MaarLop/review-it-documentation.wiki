@@ -1,4 +1,4 @@
-![Untitled Workspace (1)](https://user-images.githubusercontent.com/31372437/118336278-ba3df600-b4e7-11eb-83b7-f6502b801512.jpg)
+![Untitled Workspace](https://user-images.githubusercontent.com/31358718/118365031-6546c200-b571-11eb-8705-83e0a34dd07a.png)
 
 
 # 1. Un usuario lista reseñas creadas en su página de incio **(sin modificar)**
