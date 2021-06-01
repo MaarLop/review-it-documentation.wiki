@@ -1,0 +1,34 @@
+![Untitled Workspace](https://user-images.githubusercontent.com/31358718/120250239-c77f1280-c253-11eb-8a2e-b051c9c7e081.png)
+
+# 1. Un usuario lista reseñas creadas en su página de incio **(sin modificar)**
+El usuario al ingresar a la app verá los post cargados hasta el momento en orden descendiente con respecto a su fecha de creación
+
+# 2. Un usuario crea un reseña **(sin modificar)**
+Ingresando un título, una descripción y un puntaje para poder postear una reseña.
+
+# 3. Buscar contenido por titulo de reseña **(sin modificar)** 
+Ahora es posible buscar el contenido que queras reseñar, mediante el título.
+
+# 4. Ver perfil **(modificado)**
+Se puede ver el perfil del propio usuario y ver el perfil de otros usuarios también. 
+
+# 5. Registrarse con Facebook o Google **(sin modificar)**
+Se puede realizar el registro a la app mediante ambas cuentas. 
+
+# 6. Filtrar reseñas **(modificado)**
+Se puede filtrar reseñas por un filtro genérico y/o por los filtros avanzados que corresponden a cada uno de los campos de la reseña. La modificación corresponde al filtro del usuario, será por nombre, apellido o ambos.
+
+# 7. Editar perfil
+Se puede editar el nombre, apellido, email o el avatar del propio usuario.
+
+# 8. Reseñas en perfil
+El usuario al ingresar a su perfil o al de otro usuario, podrá visualizar las reseñas del usuario de ese perfil.
+
+# 9. Buscar usuario
+Se puede buscar el usuario a seguir o ver su perfil.
+
+# 10. Seguir usuario
+Se puede empezar a seguir usuarios ingresando al perfil de estos o a través del buscador de usuarios.
+
+# 11. Comentar reseña
+Se puede puede comentar con emojis una reseña. 
