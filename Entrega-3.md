@@ -38,3 +38,15 @@ Se puede eliminar reseñas propias.
 
 # 13. Dejar de seguir usuario
 Se puede dejar de seguir usuarios ingresando al perfil de estos o a través del buscador de usuarios.
+
+# 14. Tooltip con información de reseña
+Se puede observar pasando el mouse por el titulo de la reseña un tooltip con la imagen de la película/serie.
+
+# 15. Like
+Se puede likear reseñas propias o ajenas. También se puede quitar el like. 
+
+# 16. Editar reseña
+Se puede editar reseñas propias.
+
+# 17. Chat
+Se puede mandar mensajes privados entre usuarios que se siguen mutuamente.  
