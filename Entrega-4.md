@@ -54,7 +54,7 @@ Se podrá denunciar a un usuario por tres diferentes tipos de situaciones:
 2. No me interesa: Este caso no suma ningun tipo de score, sólo se deja de seguir al usuario y se agrega a una lista de usuarios bloqueados para que si el perfil fuese público, no aparezca en el inicio del usuario.
 3. Lenguaje inapropiado: Esta opción le dará 2 puntos al usuario que se suman al score que tiene.
 
-#18. Denunciar reseña
+# 18. Denunciar reseña
 Un usuario puede denunciar una reseña por los mismos 3 casos que lo haría para un usuario. 
 1. Spoiler: Al denunciar una reseña por spoiler el usuario recibe 2 puntos de penalidad
 2. No me interesa: Este caso no suma ningun tipo de score, sólo se deja la reseña en un listado de reseñas bloqueadas para no verla nuevamente en el inicio.
