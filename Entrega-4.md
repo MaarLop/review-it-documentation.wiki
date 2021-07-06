@@ -50,12 +50,12 @@ Se puede mandar mensajes privados entre usuarios que se siguen mutuamente.
 
 # 17. Denunciar usuario
 Se podrá denunciar a un usuario por tres diferentes tipos de situaciones:
-1. Spoiler: Al denunciar a un usuario por spoiler se le suma un score 3 puntos para recibir una penalidad por esto (al llegar a 5 puntos, el usuario no puede publicar por un mes)
-2. No me interesa: Este caso no suma ningun tipo de score, sólo se deja de seguir al usuario y se agrega a una lista de usuarios bloqueados para que si el perfil fuese público, no aparezca en el inicio del usuario.
-3. Lenguaje inapropiado: Esta opción le dará 2 puntos al usuario que se suman al score que tiene.
+1. Spoiler: Al denunciar a un usuario por spoiler se le suma un score 3 puntos para recibir una penalidad por esto (al llegar a 5 puntos, el usuario no puede publicar por un tiempo parametrizable), se deja de seguir al usuario y se agrega a una lista de usuarios bloqueados para que si el perfil fuese público, no aparezca en el inicio del usuario.
+2. No me interesa: Este caso no suma ningún tipo de score, sólo se deja de seguir al usuario y se agrega a una lista de usuarios bloqueados para que si el perfil fuese público, no aparezca en el inicio del usuario.
+3. Lenguaje inapropiado: Esta opción le dará 2 puntos al usuario que se suman al score que tiene, se deja de seguir al usuario y se agrega a una lista de usuarios bloqueados para que si el perfil fuese público, no aparezca en el inicio del usuario.
 
 # 18. Denunciar reseña
 Un usuario puede denunciar una reseña por los mismos 3 casos que lo haría para un usuario. 
-1. Spoiler: Al denunciar una reseña por spoiler el usuario recibe 2 puntos de penalidad
-2. No me interesa: Este caso no suma ningun tipo de score, sólo se deja la reseña en un listado de reseñas bloqueadas para no verla nuevamente en el inicio.
-3. Lenguaje inapropiado: Esta opción le dará 1 puntos al usuario que publicó la reseña.
+1. Spoiler: Al denunciar una reseña por spoiler el usuario recibe 1 punto de penalidad y se deja la reseña en un listado de reseñas bloqueadas para no verla nuevamente.
+2. No me interesa: Este caso no suma ningún tipo de score, sólo se deja la reseña en un listado de reseñas bloqueadas para no verla nuevamente en el inicio.
+3. Lenguaje inapropiado: Esta opción le dará 1 punto de penalidad al usuario que publicó la reseña y se deja la reseña en un listado de reseñas bloqueadas para no verla nuevamente.
